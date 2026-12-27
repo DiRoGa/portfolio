@@ -6,137 +6,206 @@
   <title>Diego Rodríguez Gallego | Desarrollador de software</title>
   <meta name="description" content="Portafolio de Diego Rodríguez Gallego, desarrollador de software en IGNIS y estudiante de Ingeniería de Software en la Universidad Rey Juan Carlos.">
   <link rel="icon" href="img/favicon.svg">
-  <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <!-- Sin "defer": así el tema se aplica antes de pintar la página -->
   <script src="js/theme.js"></script>
+  <script src="js/notes.js" defer></script>
+  <script src="js/viewer.js" defer></script>
 </head>
 <body>
-
-  <header class="hero">
-    <nav class="bar wrap" aria-label="Principal">
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#trayectoria">Trayectoria</a>
-      <a href="#tecnologias">Tecnologías</a>
+  <header class="top">
+    <nav aria-label="Principal">
+      <a href="#experiencia">Experiencia</a>
       <a href="#proyectos">Proyectos</a>
+      <a href="#tecnologias">Tecnologías</a>
+      <a href="#formacion">Formación</a>
       <a href="#contacto">Contacto</a>
-      <button class="theme" id="theme" type="button">Modo oscuro</button>
     </nav>
-    <div class="hero-main wrap">
-      <div class="name-box">
-        <h1 aria-label="Diego Rodríguez Gallego">
-          <span class="n1">Diego</span>
-          <span class="n2">Rodríguez</span>
-          <span class="n3">Gallego</span>
-        </h1>
-      </div>
-      <div class="hero-text">
-        <p>Desarrollador de software en IGNIS y estudiante de Ingeniería de Software en la Universidad Rey Juan Carlos.</p>
-        <div class="actions">
-          <a class="btn full" href="mailto:rodgaldiego@gmail.com">Escríbeme</a>
-          <a class="btn" href="https://github.com/DiRoGa">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/diego-rodriguez-gallego-626998266/">LinkedIn</a>
-        </div>
-      </div>
-    </div>
+    <button class="theme" id="theme" type="button">Modo oscuro</button>
   </header>
 
   <main>
-    <section class="about wrap" id="sobre-mi">
-      <h2>Sobre mí</h2>
-      <div>
-        <p class="lead">Me apasiona la informática. Siempre me ha gustado investigar nuevas tecnologías y usar lo que aprendo para resolver problemas de la vida real.</p>
-        <p>Me interesan el desarrollo de software, DevOps y la gestión de bases de datos.</p>
-        <p>Hablo español (nativo) e inglés (B2, Cambridge).</p>
+    <div class="row intro">
+      <div class="text">
+        <h1>Diego Rodríguez Gallego</h1>
+        <p class="lead">Soy desarrollador de software en IGNIS y estudiante de Ingeniería de Software en la Universidad Rey Juan Carlos. Siempre he tenido un gran interés por investigar nuevas tecnologías, y busco utilizar estos conocimientos para resolver problemas de la vida real.<a class="ref is-marked" href="#nota-1" id="ref-1" aria-label="Nota 1">1</a></p>
+        <p class="links">
+          <a href="mailto:rodgaldiego@gmail.com">Contactar</a>
+          <a href="https://github.com/DiRoGa">GitHub</a>
+          <a href="https://www.linkedin.com/in/diego-rodriguez-gallego-626998266/">LinkedIn</a>
+        </p>
+      </div>
+        <aside class="margin" aria-label="Notas">
+          <p class="note is-marked" id="nota-1"><a href="#ref-1" aria-label="Volver al texto de la nota 1">1</a><span>La literatura es una de mis aficiones, y de ahí surge el diseño de esta página: al igual que en un libro anotado, los detalles se encuentran en el margen.</span></p>
+        </aside>
+    </div>
+
+    <section id="experiencia">
+      <div class="row">
+        <h2>Experiencia</h2>
+        <div class="text">
+          <h3>Desarrollador de software</h3>
+          <p class="meta">IGNIS, actualidad</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="text">
+          <h3>Clases particulares</h3>
+          <p class="meta">2023 hasta la actualidad</p>
+          <p>He impartido clases particulares de programación a nivel universitario, tanto de manera práctica como teórica.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="text">
+          <h3>Ingeniero DevOps</h3>
+          <p class="meta">Carrefour España, 6 meses en 2025</p>
+          <p>Soporte en tareas de integración y despliegue continuos, utilizando herramientas como Jenkins, Groovy, Bitbucket y Python.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="text">
+          <h3>Profesor de programación</h3>
+          <p class="meta">Colegio Montetabor, 1 año</p>
+          <p>Clases extraescolares de programación para alumnos de educación primaria.<a class="ref" href="#nota-2" id="ref-2" aria-label="Nota 2">2</a></p>
+        </div>
+        <aside class="margin" aria-label="Notas">
+          <p class="note" id="nota-2"><a href="#ref-2" aria-label="Volver al texto de la nota 2">2</a><span>He impartido clases con Arduino Uno, Scratch, Android Studio y distintas tecnologías web; a nivel software como hardware.</span></p>
+        </aside>
       </div>
     </section>
 
-    <section class="path wrap" id="trayectoria">
-      <h2>Trayectoria</h2>
-      <p class="key">Como en un repositorio: la carrera es la línea principal y cada trabajo, una rama. La de IGNIS sigue abierta.</p>
-      <ol class="graph">
-        <li class="base">
-          <h3>Ingeniería de Software</h3>
-          <p class="where">Universidad Rey Juan Carlos, desde 2021</p>
-        </li>
-        <li class="job">
-          <h3>Profesor de programación</h3>
-          <p class="where">Colegio Montetabor, 1 año</p>
-          <p class="what">Clases extraescolares para alumnos de primaria.</p>
-        </li>
-        <li class="job">
-          <h3>Ingeniero DevOps</h3>
-          <p class="where">Carrefour España, 6 meses en 2025</p>
-          <p class="what">Integración y despliegue continuos con Jenkins, Groovy, Bitbucket y Python.</p>
-        </li>
-        <li class="job open">
-          <h3>Desarrollador de software</h3>
-          <p class="where">IGNIS, actualidad</p>
-        </li>
-      </ol>
+    <section id="proyectos">
+      <div class="row">
+        <h2>Proyectos</h2>
+        <div class="text">
+          <h3>LoL-Picker</h3>
+          <p class="meta">Python, Rich y la API de Riot Games</p>
+          <p>Aplicación de terminal que recomienda campeones, bloqueos y runas para League of Legends<a class="ref" href="#nota-3" id="ref-3" aria-label="Nota 3">3</a> basándose en el historial de partidas del usuario. La aplicación únicamente realiza recomendaciones: la decisión final depende siempre del jugador.</p>
+          <p>Debido a que un porcentaje de victorias calculado con pocas partidas puede resultar engañoso, los resultados se ajustan según la cantidad de partidas disputadas.</p>
+		  <p>Utiliza los datos del jugador que ha iniciado sesión para mostrar estadísticas y adaptar recomendaciones en partidas en vivo.</p>
+          <p class="code"><a href="https://github.com/DiRoGa/LoL-Picker">Ver código de LoL-Picker</a></p>
+        </div>
+        <aside class="margin" aria-label="Notas">
+          <p class="note" id="nota-3"><a href="#ref-3" aria-label="Volver al texto de la nota 3">3</a><span>Los videojuegos son otra de mis aficiones. Comencé este proyecto en 2022 y continúa en desarrollo.</span></p>
+        </aside>
+        <div class="gallery">
+          <figure>
+            <a href="img/lol-picker.webp" aria-label="Ampliar imagen: Recomendación de campeones y runas"><img src="img/lol-picker.webp" width="1500" height="688" loading="lazy" alt="Pantalla de LoL-Picker con tres campeones recomendados contra Yasuo y sus páginas de runas."></a>
+            <figcaption>Recomendación de campeones y runas</figcaption>
+          </figure>
+          <figure>
+            <a href="img/lol-bloqueos.webp" aria-label="Ampliar imagen: Recomendación de bloqueos"><img src="img/lol-bloqueos.webp" width="1500" height="688" loading="lazy" alt="Pantalla de LoL-Picker con tres bloqueos, tres campeones y sus runas recomendadas."></a>
+            <figcaption>Recomendación de bloqueos</figcaption>
+          </figure>
+          <figure>
+            <a href="img/lol-menu.webp" aria-label="Ampliar imagen: Menú principal y enfrentamientos"><img src="img/lol-menu.webp" width="1500" height="859" loading="lazy" alt="Menú principal de LoL-Picker con los mejores y peores enfrentamientos del jugador."></a>
+            <figcaption>Menú principal y enfrentamientos</figcaption>
+          </figure>
+          <figure>
+            <a href="img/lol-partida.webp" aria-label="Ampliar imagen: Seguimiento de la partida en vivo"><img src="img/lol-partida.webp" width="1500" height="480" loading="lazy" alt="Pantalla de LoL-Picker durante una partida, con las estadísticas del jugador."></a>
+            <figcaption>Seguimiento de la partida en vivo</figcaption>
+          </figure>
+          <p class="gallery-note">Imágenes con datos de ejemplo. Seleccione una para ampliarla.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="text">
+          <h3>Genrer</h3>
+          <p class="meta">Python, Streamlit, pandas y la API de Spotify</p>
+          <p>Aplicación web que permite segmentar una playlist de Spotify en varias, según los géneros de las canciones pertenecientes a la misma. Permite combinar los géneros seleccionados en una sola playlist, corregir la clasificación de cada canción y consultar estadísticas.</p>
+          <p>Para identificar el género de cada artista se consultan tres fuentes: Spotify, Wikidata y MusicBrainz.<a class="ref" href="#nota-4" id="ref-4" aria-label="Nota 4">4</a></p>
+          <p class="code"><a href="https://github.com/DiRoGa/Genrer">Ver código de Genrer</a></p>
+        </div>
+        <aside class="margin" aria-label="Notas">
+          <p class="note" id="nota-4"><a href="#ref-4" aria-label="Volver al texto de la nota 4">4</a><span>La clasificación se basa en reglas, y no en modelos de inteligencia artificial. Debido a que el género se asigna a cada artista y no a cada canción, el resultado es orientativo.</span></p>
+        </aside>
+        <div class="gallery">
+          <figure>
+            <a href="img/genrer-playlists.webp" aria-label="Ampliar imagen: División de una playlist por géneros"><img src="img/genrer-playlists.webp" width="1460" height="826" loading="lazy" alt="Pantalla de Genrer con las canciones de una playlist agrupadas en rock y metal, pop y electrónica, y un botón para crear ocho playlists."></a>
+            <figcaption>División de una playlist por géneros</figcaption>
+          </figure>
+          <figure>
+            <a href="img/genrer-estadisticas.webp" aria-label="Ampliar imagen: Estadísticas de la playlist"><img src="img/genrer-estadisticas.webp" width="1460" height="570" loading="lazy" alt="Gráficos de Genrer con los géneros por década y los artistas con más canciones."></a>
+            <figcaption>Estadísticas de la playlist</figcaption>
+          </figure>
+          <p class="gallery-note">Imágenes con datos de ejemplo. Seleccione una para ampliarla.</p>
+        </div>
+      </div>
+
+      <!-- FarmerCrafter: completa los textos y borra esta línea y la de cierre para mostrarlo.
+      <div class="row">
+        <div class="text">
+          <h3>FarmerCrafter</h3>
+          <p class="meta">Tecnologías</p>
+          <p>Qué es y para qué sirve.</p>
+        </div>
+      </div>
+      -->
     </section>
 
-    <section class="tech" id="tecnologias">
-      <div class="wrap">
+    <section id="tecnologias">
+      <div class="row">
         <h2>Tecnologías</h2>
-        <dl>
-          <div><dt>Lenguajes</dt><dd>Java, Python, JavaScript, Groovy, Pascal, MIPS</dd></div>
-          <div><dt>Web</dt><dd>HTML5, CSS, React, Angular, Bootstrap, Spring Boot</dd></div>
+        <dl class="text">
+          <div><dt>Lenguajes</dt><dd>Java, Python, JavaScript, Groovy, C, Pascal,<a class="ref" href="#nota-5" id="ref-5" aria-label="Nota 5">5</a> MIPS</dd></div>
+          <div><dt>Web</dt><dd>HTML5, CSS, React, Svelte, Angular, Bootstrap, Spring Boot, TypeScript</dd></div>
           <div><dt>Bases de datos</dt><dd>MySQL, PostgreSQL, MongoDB</dd></div>
           <div><dt>Integración continua</dt><dd>Jenkins, Git, Bitbucket</dd></div>
           <div><dt>Hardware</dt><dd>Arduino Uno</dd></div>
         </dl>
+        <aside class="margin" aria-label="Notas">
+          <p class="note" id="nota-5"><a href="#ref-5" aria-label="Volver al texto de la nota 5">5</a><span>Pascal es uno de los lenguajes que impartí en clases de programación en 2022, junto con HTML5, CSS y JavaScript.</span></p>
+        </aside>
       </div>
     </section>
 
-    <section class="projects wrap" id="proyectos">
-      <h2>Proyectos</h2>
-
-      <article class="project">
-        <h3>LoL-Picker</h3>
-        <div class="about-project">
-          <p>Aplicación de terminal para League of Legends que sugiere campeones, bloqueos y runas a partir de tu propio historial de partidas.</p>
-          <p class="detail">Ajusta los porcentajes de victoria según el número de partidas, para que una racha corta no gane a un historial sólido. Solo lee datos del cliente del juego: nunca elige por ti. Está en desarrollo y, por ahora, probada con datos simulados.</p>
-          <p class="made">Hecho con Python, Rich y la API de Riot Games</p>
-          <a class="btn full" href="https://github.com/DiRoGa/LoL-Picker">Ver código de LoL-Picker</a>
+    <section id="formacion">
+      <div class="row">
+        <h2>Formación</h2>
+        <div class="text">
+          <h3>Ingeniería de Software</h3>
+          <p class="meta">Universidad Rey Juan Carlos, desde 2021</p>
+          <p>Idiomas: español (nativo) e inglés (B2, University of Cambridge).<a class="ref" href="#nota-6" id="ref-6" aria-label="Nota 6">6</a></p>
         </div>
-        <img src="img/lol-picker.webp" width="1500" height="693" loading="lazy" alt="Pantalla de selección de campeón de LoL-Picker, con tres campeones recomendados contra Yasuo y sus páginas de runas. Datos de ejemplo.">
-      </article>
+        <aside class="margin" aria-label="Notas">
+          <p class="note" id="nota-6"><a href="#ref-6" aria-label="Volver al texto de la nota 6">6</a><span>Con anterioridad, entre 2013 y 2014, realicé cursos de programación web, Arduino y desarrollo de videojuegos en ICAI.</span></p>
+        </aside>
+      </div>
+    </section>
 
-      <article class="project">
-        <h3>Genrer</h3>
-        <div class="about-project">
-          <p>Aplicación web que clasifica por géneros las canciones de tus playlists de Spotify y crea una playlist nueva con los que elijas.</p>
-          <p class="detail">Busca el género de cada artista en Spotify, Deezer, iTunes y MusicBrainz. Antes de crear la playlist puedes ver estadísticas, corregir la clasificación y revisar el resultado.</p>
-          <p class="made">Hecho con Python, Streamlit, pandas y la API de Spotify</p>
-          <a class="btn full" href="https://github.com/DiRoGa/Genrer">Ver código de Genrer</a>
+    <section id="aficiones">
+      <div class="row">
+        <h2>Aficiones</h2>
+        <div class="text">
+          <p>Tengo un gran interés por la literatura, la poesía, la filosofía y los videojuegos. Además, he participado en diversos debates y charlas sobre temas de actualidad, y he redactado artículos para una revista local.</p>
         </div>
-      </article>
+      </div>
+    </section>
 
-      <!-- FarmerCrafter: completa los textos y quita esta línea y la de cierre para mostrarlo.
-      <article class="project">
-        <h3>FarmerCrafter</h3>
-        <div class="about-project">
-          <p>Qué es y para qué sirve.</p>
-          <p class="detail">Qué tiene de interesante por dentro.</p>
-          <p class="made">Hecho con ...</p>
-          <a class="btn full" href="https://github.com/DiRoGa/FarmerCrafter">Ver código de FarmerCrafter</a>
+    <section id="contacto">
+      <div class="row">
+        <h2>Contacto</h2>
+        <div class="text">
+          <p>Me interesan los puestos relacionados con el desarrollo de software, DevOps y la gestión de bases de datos. Si considera que mi perfil puede encajar en su equipo, puede contactar conmigo por correo electrónico.</p>
+          <a class="mail" href="mailto:rodgaldiego@gmail.com">rodgaldiego@gmail.com</a>
+          <p class="links">
+            <a href="https://github.com/DiRoGa">GitHub</a>
+            <a href="https://www.linkedin.com/in/diego-rodriguez-gallego-626998266/">LinkedIn</a>
+          </p>
         </div>
-      </article>
-      -->
+      </div>
     </section>
   </main>
 
-  <footer class="contact" id="contacto">
-    <div class="wrap">
-      <h2>Contacto</h2>
-      <a class="mail" href="mailto:rodgaldiego@gmail.com">rodgaldiego@gmail.com</a>
-      <div class="actions">
-        <a class="btn" href="https://github.com/DiRoGa">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/diego-rodriguez-gallego-626998266/">LinkedIn</a>
-      </div>
-      <p class="foot">© 2026 Diego Rodríguez Gallego</p>
+  <footer class="foot"><p>© 2026 Diego Rodríguez Gallego</p></footer>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-caption">
+    <div class="viewer-bar">
+      <p id="viewer-caption"></p>
+      <button type="button" id="viewer-close">Cerrar</button>
     </div>
-  </footer>
+    <div class="viewer-image"><img id="viewer-img" src="data:," alt=""></div>
+  </dialog>
 </body>
 </html>
